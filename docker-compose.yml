@@ -53,7 +53,7 @@ services:
     restart: unless-stopped
     environment:
       RABBITMQ_ADDRESSES: rabbitmq1:5672,rabbitmq2:5672
-      # ms-catalog: descuenta y devuelve cupos al crear o cancelar una cita. En la EC2 el contenedor se llama "catalog".
+      # ms-catalog: descuenta y devuelve cupos al crear o cancelar una cita. En la EC2 debe coincidir con el nombre del contenedor de catalog (verificar).
       CATALOG_URL: ${CATALOG_URL:-http://catalog:8082}
       # Pacientes simulados que reservan y cancelan horas (false para apagarlos).
       DEMANDA_SIMULADA: ${DEMANDA_SIMULADA:-true}
